@@ -198,6 +198,14 @@
               <ul class="nav flex-column">
               </ul>
             </li>
+            <li class="nav-item" data-bs-level="2"><a href="#ozon" class="nav-link">Ozon</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_18" class="nav-link">Системы хранения</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
               </ul>
             </li>
         </ul>
@@ -269,6 +277,14 @@
     - <a href="#promotion-media">Медиакампании</a><br />
     - <a href="#promotion-clusters">Поисковые кластеры</a><br />
     - <a href="#promotion-statistics">Статистика рекламы</a></li>
+</ul>
+<ul>
+<li><strong>Ozon</strong><br />
+    - <a href="#ozon-catalogue">Каталог товаров Ozon</a></li>
+</ul>
+<ul>
+<li><strong>Системы хранения</strong><br />
+    - <a href="#sql-storage">Хранилище SQL</a></li>
 </ul>
 <h2 id="_2">Контент</h2>
 <h3 id="catalogue">Каталог товаров</h3>
@@ -348,6 +364,10 @@
 <tr>
 <td><code>getFailedCards</code></td>
 <td>Получает карточки, при создании которых возникла ошибка</td>
+</tr>
+<tr>
+<td><code>getBlockedCards</code></td>
+<td>Получает список заблокированных карточек товаров с причинами блокировки |</td>
 </tr>
 </tbody>
 </table>
@@ -1193,6 +1213,162 @@
 <tr>
 <td>dailySearchClustersStatistics</td>
 <td>Получает статистику по поисковым кластерам по дням</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ozon">Ozon</h2>
+<h3 id="ozon-catalogue">Каталог товаров Ozon</h3>
+<p>Блок позволяет читать, создавать, обновлять и архивировать карточки товаров Ozon. Для работы подключите к узлу аккаунт Ozon.</p>
+<h4 id="_15">Чтение каталога</h4>
+<p>Аккаунт: Ozon<br />
+Доступ: чтение</p>
+<table>
+<thead>
+<tr>
+<th>Инструмент</th>
+<th>Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>getProductList</code></td>
+<td>Получает список товаров</td>
+</tr>
+<tr>
+<td><code>getProductInfoList</code></td>
+<td>Получает сведения о выбранных товарах</td>
+</tr>
+<tr>
+<td><code>getProductAttributes</code></td>
+<td>Получает характеристики товаров</td>
+</tr>
+<tr>
+<td><code>getProductDescription</code></td>
+<td>Получает описание товара</td>
+</tr>
+<tr>
+<td><code>getProductPictures</code></td>
+<td>Получает изображения товаров</td>
+</tr>
+<tr>
+<td><code>getProductRatingBySku</code></td>
+<td>Получает рейтинг товаров по SKU</td>
+</tr>
+<tr>
+<td><code>getProductLimits</code></td>
+<td>Получает лимиты на работу с товарами</td>
+</tr>
+<tr>
+<td><code>getProductStocksByWarehouseFbo</code></td>
+<td>Получает остатки товаров на складах FBO</td>
+</tr>
+<tr>
+<td><code>getProductSubscription</code></td>
+<td>Получает данные о подписках на товары по SKU</td>
+</tr>
+<tr>
+<td><code>getProductsWrongVolume</code></td>
+<td>Получает список товаров с некорректными габаритами</td>
+</tr>
+<tr>
+<td><code>getRelatedSkus</code></td>
+<td>Получает связанные SKU товара</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_16">Создание и обновление карточек</h4>
+<p>Аккаунт: Ozon<br />
+Доступ: чтение и запись</p>
+<table>
+<thead>
+<tr>
+<th>Инструмент</th>
+<th>Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>importProducts</code></td>
+<td>Создаёт или обновляет карточки товаров</td>
+</tr>
+<tr>
+<td><code>importProductsBySku</code></td>
+<td>Создаёт карточку на основе существующего SKU</td>
+</tr>
+<tr>
+<td><code>getImportProductsInfo</code></td>
+<td>Получает результат импорта товаров</td>
+</tr>
+<tr>
+<td><code>updateProductAttributes</code></td>
+<td>Обновляет характеристики товаров</td>
+</tr>
+<tr>
+<td><code>importProductPictures</code></td>
+<td>Загружает изображения в карточки товаров</td>
+</tr>
+<tr>
+<td><code>updateProductOfferId</code></td>
+<td>Меняет артикул продавца</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_17">Архивирование и удаление</h4>
+<p>Аккаунт: Ozon<br />
+Доступ: запись</p>
+<table>
+<thead>
+<tr>
+<th>Инструмент</th>
+<th>Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>archiveProducts</code></td>
+<td>Переносит товары в архив</td>
+</tr>
+<tr>
+<td><code>unarchiveProducts</code></td>
+<td>Восстанавливает товары из архива</td>
+</tr>
+<tr>
+<td><code>deleteProducts</code></td>
+<td>Удаляет из архива товары без SKU</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_18">Системы хранения</h2>
+<h3 id="sql-storage">Хранилище SQL</h3>
+<p>Узел позволяет хранить данные в базе SQLite и работать с ними с помощью SQL-запросов. Например, в таблице можно сохранять результаты проверок или отмечать, по каким записям уже отправили уведомление.</p>
+<p>Доступ: чтение и запись</p>
+<table>
+<thead>
+<tr>
+<th>Инструмент</th>
+<th>Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>listTables</code></td>
+<td>Получает список таблиц</td>
+</tr>
+<tr>
+<td><code>getTableInfo</code></td>
+<td>Получает схему указанной таблицы</td>
+</tr>
+<tr>
+<td><code>query</code></td>
+<td>Читает данные из таблиц по SQL-запросу</td>
+</tr>
+<tr>
+<td><code>exec</code></td>
+<td>Выполняет SQL-команду, например добавляет или обновляет записи</td>
+</tr>
+<tr>
+<td><code>migrate</code></td>
+<td>Применяет изменения к структуре базы данных</td>
 </tr>
 </tbody>
 </table>
