@@ -34,3 +34,5 @@ nav:
     - Grok: "5-ai/03-grok.md"
     - QwenWork: "5-ai/04-qwen-work.md"
     - Gemini: "5-ai/05-gemini.md"
+    - Manus: "5-ai/06-manus.md"
+    - Mistral Vibe: "5-ai/07-mistral-vibe.md"
