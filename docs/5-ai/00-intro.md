@@ -39,4 +39,7 @@ MCP  — это протокол, который позволяет ИИ-аге�
 - Подключить [ChatGPT](02-chat-gpt.md)
 - Подключить [QwenWork](04-qwen-work.md)
 - Подключить [Gemini](05-gemini.md)
+- Подключить [Manus](06-manus.md)
+- Подключить [Mistral Vibe](07-mistral-vibe.md)
+
 

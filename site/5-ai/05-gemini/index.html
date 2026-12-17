@@ -114,6 +114,14 @@
 <li>
     <a href="./" class="dropdown-item active" aria-current="page">Gemini</a>
 </li>
+                                    
+<li>
+    <a href="../06-manus/" class="dropdown-item">Manus</a>
+</li>
+                                    
+<li>
+    <a href="../07-mistral-vibe/" class="dropdown-item">Mistral Vibe</a>
+</li>
                                 </ul>
                             </li>
                         </ul>
@@ -130,7 +138,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a rel="next" class="nav-link disabled">
+                                <a rel="next" href="../06-manus/" class="nav-link">
                                     Next <i class="fa fa-arrow-right"></i>
                                 </a>
                             </li>
@@ -154,6 +162,10 @@
             
             <li class="nav-item" data-bs-level="1"><a href="#_1" class="nav-link">Общая информация</a>
               <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Видеоинструкция</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
             <li class="nav-item" data-bs-level="2"><a href="#connect" class="nav-link">Подключение</a>
               <ul class="nav flex-column">
               </ul>
@@ -162,15 +174,15 @@
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Обновление инструментов</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">Обновление инструментов</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">Отключение и удаление коннектора</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">Отключение и удаление коннектора</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">Если не подключается</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_5" class="nav-link">Если не подключается</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -195,6 +207,9 @@
 <p>Добавить собственный коннектор можно только в веб-версии Gemini с <strong>английским</strong> интерфейсом. Откройте страницу коннекторов по ссылке <a href="https://gemini.google.com/customize/connectors?hl=en">gemini.google.com/customize/connectors?hl=en</a>.</p>
 <p>Если браузер предлагает перевести страницу на русский, откажитесь: в переводе кнопка добавления не отображается.</p>
 </blockquote>
+<h2 id="_2">Видеоинструкция</h2>
+<p><a href="https://youtu.be/d8yqrAbvXi4">Смотреть на YouTube →</a></p>
+<p><a href="https://rutube.ru/video/8038c978aae115fd85d7fa3c235e6bab/">Смотреть на RuTube →</a></p>
 <h2 id="connect">Подключение</h2>
 <ol>
 <li>
@@ -236,7 +251,7 @@
 </blockquote>
 <p><img alt="" src="../img/gemini/gemini-chat-answer.png" /></p>
 <p>Если Gemini получил данные из MarketAut — например, показал список вопросов или сообщил, что неотвеченных вопросов нет, — подключение настроено корректно.</p>
-<h2 id="_2">Обновление инструментов</h2>
+<h2 id="_3">Обновление инструментов</h2>
 <p>Если в диаграмме MarketAut появились новые инструменты или изменились существующие, переподключите коннектор:</p>
 <ol>
 <li>Откройте <strong>Customize → Connectors</strong> и нажмите на коннектор <strong>MarketAut WB</strong>;</li>
@@ -244,14 +259,14 @@
 <li>Снова подключите коннектор по шагам из раздела <a href="#connect">Подключение</a>.</li>
 </ol>
 <p>После этого в Gemini появится актуальный список инструментов.</p>
-<h2 id="_3">Отключение и удаление коннектора</h2>
+<h2 id="_4">Отключение и удаление коннектора</h2>
 <ol>
 <li>Откройте <strong>Customize → Connectors</strong> и нажмите на коннектор <strong>MarketAut WB</strong>;</li>
 <li>Чтобы временно отключить коннектор, нажмите <strong>Disconnect</strong>. Чтобы удалить его полностью, нажмите <strong>⋯</strong> и выберите <strong>Delete</strong>.<p><img alt="" src="../img/gemini/gemini-connector-menu.png" /></p>
 </li>
 </ol>
 <p>Чтобы подключить коннектор снова, повторите шаги из раздела <a href="#connect">Подключение</a>.</p>
-<h2 id="_4">Если не подключается</h2>
+<h2 id="_5">Если не подключается</h2>
 <p><strong>Ошибка «Account linking is required to use this custom app».</strong> Gemini не получил разрешение от MarketAut. Проверьте, что:</p>
 <ul>
 <li>браузер не блокирует всплывающие окна на gemini.google.com;</li>

@@ -1,6 +1,6 @@
 # Инструменты MarketAut
 
-MarketAut предоставляет инструменты для работы с магазином Wildberries через поддерживаемые ИИ-сервисы: ChatGPT, Claude, Gemini, Grok и QwenWork.
+MarketAut предоставляет инструменты для работы с магазином Wildberries через поддерживаемые ИИ-сервисы: ChatGPT, Claude, Gemini, Grok, Manus, Mistral Vibe и QwenWork.
 
 Инструменты добавляются в диаграмму в виде узлов. Можно подключить всю группу с помощью пункта **ALL** или выбрать только отдельные функции.
 

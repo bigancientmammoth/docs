@@ -20,13 +20,16 @@ MarketAut может работать с языковыми моделями ч�
 Ниже собраны популярные языковые модели и ИИ-ассистенты, которые подходят для работы с MarketAut.
 
 
-| Сервис   | Тип                                       | Поставщик     | Официальный сайт                               |
-| -------- | ----------------------------------------- | ------------- | ---------------------------------------------- |
-| ChatGPT  | ИИ-ассистент                              | OpenAI        | [chatgpt.com](https://chatgpt.com)             |
-| Claude   | ИИ-ассистент                              | Anthropic     | [claude.ai](https://claude.ai)                 |
-| Gemini   | ИИ-ассистент                              | Google        | [gemini.google.com](https://gemini.google.com) |
-| Grok     | ИИ-ассистент                              | xAI           | [grok.com](https://grok.com)                   |
-| QwenWork | Рабочая ИИ-платформа на базе моделей Qwen | Alibaba Cloud | [qwenwork.ai](https://qwenwork.ai/)            |
+| Сервис       | Тип                                       | Поставщик     | Официальный сайт                               |
+| ------------ | ----------------------------------------- | ------------- | ---------------------------------------------- |
+| ChatGPT      | ИИ-ассистент                              | OpenAI        | [chatgpt.com](https://chatgpt.com)             |
+| Claude       | ИИ-ассистент                              | Anthropic     | [claude.ai](https://claude.ai)                 |
+| Gemini       | ИИ-ассистент                              | Google        | [gemini.google.com](https://gemini.google.com) |
+| Grok         | ИИ-ассистент                              | xAI           | [grok.com](https://grok.com)                   |
+| Manus        | ИИ-агент                                  | Manus AI      | [manus.im](https://manus.im)                   |
+| Mistral Vibe | ИИ-агент для работы и кода                | Mistral AI    | [chat.mistral.ai](https://chat.mistral.ai)     |
+| QwenWork     | Рабочая ИИ-платформа на базе моделей Qwen | Alibaba Cloud | [qwenwork.ai](https://qwenwork.ai/)            |
+|              |                                           |               |                                                |
 
 ## Что даёт подключение к MarketAut
 
@@ -34,7 +37,7 @@ MarketAut может работать с языковыми моделями ч�
 
 ## Текущий статус
 
-На текущий момент подключение к MarketAut доступно для ChatGPT, Claude, Gemini, Grok и QwenWork. Инструкции по подключению размещены в разделе [Работа с ИИ](/5-ai/00-intro/).
+На текущий момент подключение к MarketAut доступно для ChatGPT, Claude, Gemini, Grok, Manus, Mistral Vibe и QwenWork. Инструкции по подключению размещены в разделе [Работа с ИИ](/5-ai/00-intro/).
 
 
 [Домашняя страница проекта](https://marketaut.ru)
