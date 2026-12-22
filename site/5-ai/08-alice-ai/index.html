@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        <link rel="canonical" href="https://marketaut.ru/5-ai/08-alice-ai/">
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Алиса AI - MarketAut</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../extra.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">MarketAut</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../../1-help/help/" class="nav-link">Помощь</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../2-quick-start/quick_start/" class="nav-link">Быстрый старт</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Начало работы</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../3-start/01-register/" class="dropdown-item">Регистрация</a>
+</li>
+                                    
+<li>
+    <a href="../../3-start/02-home/" class="dropdown-item">Домашняя страница</a>
+</li>
+                                    
+<li>
+    <a href="../../3-start/03-api-token/" class="dropdown-item">Получение API-токена</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Работа в системе</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../4-platform/00-intro/" class="dropdown-item">Общие концепции</a>
+</li>
+                                    
+<li>
+    <a href="../../4-platform/01-accounts/" class="dropdown-item">Аккаунты</a>
+</li>
+                                    
+<li>
+    <a href="../../4-platform/02-account-types/" class="dropdown-item">Типы аккаунтов</a>
+</li>
+                                    
+<li>
+    <a href="../../4-platform/03-diagrams/" class="dropdown-item">Диаграммы</a>
+</li>
+                                    
+<li>
+    <a href="../../4-platform/04-diagrams-edit/" class="dropdown-item">Настройка диаграмм</a>
+</li>
+                                    
+<li>
+    <a href="../../4-platform/05-tools/" class="dropdown-item">Инструменты</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Работа с ИИ</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../00-intro/" class="dropdown-item">Начало работы</a>
+</li>
+                                    
+<li>
+    <a href="../01-claude/" class="dropdown-item">Claude</a>
+</li>
+                                    
+<li>
+    <a href="../02-chat-gpt/" class="dropdown-item">ChatGPT</a>
+</li>
+                                    
+<li>
+    <a href="../03-grok/" class="dropdown-item">Grok</a>
+</li>
+                                    
+<li>
+    <a href="../04-qwen-work/" class="dropdown-item">QwenWork</a>
+</li>
+                                    
+<li>
+    <a href="../05-gemini/" class="dropdown-item">Gemini</a>
+</li>
+                                    
+<li>
+    <a href="../06-manus/" class="dropdown-item">Manus</a>
+</li>
+                                    
+<li>
+    <a href="../07-mistral-vibe/" class="dropdown-item">Mistral Vibe</a>
+</li>
+                                    
+<li>
+    <a href="./" class="dropdown-item active" aria-current="page">Алиса AI</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../07-mistral-vibe/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" class="nav-link disabled">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#ai" class="nav-link">Алиса AI</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Общая информация</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#marketaut" class="nav-link">Создание токена в MarketAut</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Подключение</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">Разрешения</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#ai_1" class="nav-link">Использование Алисы AI</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">Отключение и удаление плагина</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_5" class="nav-link">Если не подключается</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="ai">Алиса AI</h1>
+<h2 id="_1">Общая информация</h2>
+<p>В этом разделе описан процесс подключения Алисы AI к платформе MarketAut по протоколу MCP.</p>
+<p>После подключения Алиса AI сможет использовать инструменты и данные, доступные в вашей диаграмме MarketAut, напрямую из диалога.</p>
+<p>Перед началом подключения убедитесь, что:</p>
+<ul>
+<li>аккаунт Wildberries создан и настроен — <a href="../../3-start/03-api-token/">Настройка аккаунта</a>;</li>
+<li>диаграмма создана, настроена и запущена — <a href="../../4-platform/03-diagrams/">Создание и запуск диаграммы</a>;</li>
+<li>получен MCP-адрес на домашней странице MarketAut — <a href="../../3-start/02-home/">Где найти MCP-адрес</a>.</li>
+</ul>
+<blockquote>
+<p><strong>Важно</strong> </p>
+<p>Подключение выполняется на сайте <a href="https://alice.yandex.ru">alice.yandex.ru</a> в режиме <strong>Действуй!</strong>. Для этого режима нужна опция <strong>Алиса Плюс</strong>. Плагины в Алисе AI доступны только в России.</p>
+<p>В режиме <strong>Действуй!</strong> Алиса AI выполняет задачи самостоятельно и может использовать инструменты, которые изменяют данные магазина, например отправляют ответы покупателям. Если просите подготовить ответ, добавьте в запрос: «только черновик, не отправляй».</p>
+</blockquote>
+<h2 id="marketaut">Создание токена в MarketAut</h2>
+<p>Алиса AI подключается к MarketAut по токену. Его нужно создать заранее.</p>
+<ol>
+<li>
+<p>В левом меню MarketAut откройте <strong>Администрирование → Токены</strong>;</p>
+<p><img alt="" src="../img/alice/alisa-01-marketaut-tokens-menu.png" /></p>
+</li>
+<li>
+<p>Нажмите <strong>Создать</strong>;</p>
+<p><img alt="" src="../img/alice/alisa-02-marketaut-token-create.png" /></p>
+</li>
+<li>
+<p>Укажите название, например <strong>Алиса AI</strong>, и при необходимости срок действия (по умолчанию 180 дней). Нажмите <strong>Сохранить</strong>;</p>
+<p><img alt="" src="../img/alice/alisa-03-marketaut-token-name.png" /></p>
+</li>
+<li>
+<p>Нажмите <strong>Копировать</strong> и сохраните токен.</p>
+<p><img alt="" src="../img/alice/alisa-04-marketaut-token-copy.png" /></p>
+</li>
+</ol>
+<p><strong>Важно:</strong> после закрытия окна посмотреть токен повторно нельзя. Если не успели его скопировать, создайте новый. Не публикуйте токен и не пересылайте его: он даёт доступ к данным вашего магазина.</p>
+<h2 id="_2">Подключение</h2>
+<ol>
+<li>
+<p>Откройте <a href="https://alice.yandex.ru">alice.yandex.ru</a>, переключитесь в режим <strong>Действуй!</strong> и в боковом меню выберите <strong>Плагины</strong>;</p>
+<p><img alt="" src="../img/alice/alisa-05-deystvuy-plugins.png" /></p>
+</li>
+<li>
+<p>Нажмите <strong>+</strong> справа от поиска;</p>
+<p><img alt="" src="../img/alice/alisa-06-add-plugin.png" /></p>
+</li>
+<li>
+<p>Заполните поля:<br />
+    - <strong>Название</strong> — любое удобное, например MarketAut WB;<br />
+    - <strong>Описание</strong> — можно не заполнять или указать, например, «Данные магазина на Wildberries: вопросы, отзывы, продажи, остатки»;<br />
+    - <strong>Адрес MCP-сервера</strong> — MCP-адрес с домашней страницы MarketAut, например https://marketaut.ru/mcp/wb;<br />
+    - <strong>Инструкция</strong> — можно не заполнять;</p>
+<p><img alt="" src="../img/alice/alisa-07-plugin-name-url.png" /></p>
+</li>
+<li>
+<p>Ниже укажите параметры авторизации:<br />
+    - <strong>Протокол подключения</strong> — Streamable HTTP;<br />
+    - <strong>Способ авторизации</strong> — API-токен;<br />
+    - <strong>Имя HTTP-заголовка</strong> — Authorization;<br />
+    - <strong>Шаблон HTTP-заголовка</strong> — <code>{token}</code>;</p>
+<p><img alt="" src="../img/alice/alisa-08-plugin-auth.png" />i</p>
+</li>
+<li>
+<p>В поле <strong>Токен аккаунта</strong> вставьте токен, скопированный в MarketAut, и нажмите <strong>Создать</strong>.</p>
+<p><img alt="" src="../img/alice/alisa-09-plugin-token.png" /></p>
+</li>
+</ol>
+<p>После подключения откроется страница плагина MarketAut WB.</p>
+<p><img alt="" src="../img/alice/alisa-10-plugin-connected.png" /></p>
+<h2 id="_3">Разрешения</h2>
+<p>На странице плагина нажмите <strong>Настроить</strong> в разделе <strong>Разрешения</strong>. Для каждой группы действий можно выбрать <strong>Всегда разрешать</strong>, <strong>Всегда спрашивать</strong> или <strong>Не разрешать</strong>.</p>
+<p><img alt="" src="../img/alice/alisa-11-permissions.png" /></p>
+<p>Рекомендуем:</p>
+<ul>
+<li><strong>Просмотр данных</strong> — Всегда разрешать;</li>
+<li><strong>Изменение данных</strong> — Всегда спрашивать;</li>
+<li><strong>Необратимые действия</strong> — Всегда спрашивать или Не разрешать;</li>
+<li><strong>Другие действия</strong> — Всегда спрашивать.</li>
+</ul>
+<p>Так Алиса AI будет получать данные без лишних вопросов, но спросит подтверждение перед тем, как что-то изменить в магазине.</p>
+<h2 id="ai_1">Использование Алисы AI</h2>
+<p>На странице плагина нажмите <strong>Попробовать</strong> и отправьте запрос, например:</p>
+<blockquote>
+<p>Выведи категории товаров Wildberries.</p>
+</blockquote>
+<p><img alt="" src="../img/alice/alisa-12-chat-request.png" /></p>
+<p>Если Алиса AI получила данные из MarketAut, например показала список категорий, подключение настроено корректно.</p>
+<p><img alt="Пример ответа Алисы AI" src="../img/alice/alisa-13-chat-answer.png" /></p>
+<p>Этот запрос нужен только для проверки подключения. Дальше можно задавать Алисе AI любые вопросы о вашем магазине Wildberries в режиме <strong>Действуй!</strong>.</p>
+<h2 id="_4">Отключение и удаление плагина</h2>
+<p>На странице плагина нажмите <strong>⋯</strong>:</p>
+<ul>
+<li><strong>Разрешения</strong> — изменить, когда Алиса AI спрашивает подтверждение;</li>
+<li><strong>Редактировать</strong> — изменить название, MCP-адрес или токен. Чтобы не менять токен, оставьте поле <strong>Токен аккаунта</strong> пустым;</li>
+<li><strong>Отключить</strong> — временно отключить плагин;</li>
+<li><strong>Удалить</strong> — удалить плагин полностью.</li>
+</ul>
+<p><img alt="" src="../img/alice/alisa-14-plugin-menu.png" /></p>
+<p>Если в диаграмме MarketAut появились новые инструменты или изменились существующие, отключите плагин и подключите его снова.</p>
+<h2 id="_5">Если не подключается</h2>
+<p>Алиса AI пишет «MCP-сервер требует авторизацию». Проверьте, что:</p>
+<ul>
+<li>адрес MCP-сервера совпадает с адресом на домашней странице MarketAut;</li>
+<li>в поле <strong>Шаблон HTTP-заголовка</strong> указано <code>{token}</code>;</li>
+<li>токен вставлен целиком: удалите его из поля и вставьте заново через кнопку <strong>Копировать</strong> в MarketAut. Если окно с токеном закрыто, создайте новый.</li>
+</ul>
+<p>Плагины недоступны или режим <strong>Действуй!</strong> не открывается. Проверьте, что:</p>
+<ul>
+<li>подключена опция <strong>Алиса Плюс</strong>;</li>
+<li>вы находитесь в России.</li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
